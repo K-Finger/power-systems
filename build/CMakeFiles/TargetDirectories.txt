@@ -1,3 +1,0 @@
-C:/Users/kiera/energy/build/CMakeFiles/networksolver.dir
-C:/Users/kiera/energy/build/CMakeFiles/edit_cache.dir
-C:/Users/kiera/energy/build/CMakeFiles/rebuild_cache.dir
